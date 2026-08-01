@@ -1,0 +1,6 @@
+{
+  "name": "Diyetisyen İkra Çoban",
+  "description": "Diyetisyen İkra Çoban danışanları için öğün planları, besin takibi, mesajlaşma ve yapay zeka destekli tarif & sağlık analizi platformu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
